@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mister Party Boat – Miami Yacht Rental</title>
+  <meta name="description" content="Vive la mejor experiencia privada en yate en Miami. Capitán incluido, música, luces, y atardeceres inolvidables. Reserva por WhatsApp o formulario.">
+  <style>
+    :root { --maxw: 1100px; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; line-height: 1.5; color: #0b1b2a; }
+    header.hero { 
+      min-height: 75vh; display: grid; place-items: center; text-align: center; padding: 3rem 1rem; 
+      background: linear-gradient(180deg, rgba(9,24,41,0.7), rgba(9,24,41,0.7)), url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
+      color: #fff;
+    }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); margin: 0 0 0.5rem; }
+    .hero p { font-size: clamp(1rem, 2.8vw, 1.25rem); opacity: 0.95; max-width: 40rem; margin: 0 auto 1.2rem; }
+    .cta { display: inline-flex; gap: .75rem; flex-wrap: wrap; justify-content: center; }
+    .btn { padding: 0.9rem 1.1rem; border-radius: 999px; border: 2px solid #ffeb99; text-decoration: none; font-weight: 600; }
+    .btn.primary { background: #ffcf33; color: #0b1b2a; border-color: #ffcf33; }
+    .btn.ghost { color: #ffeb99; }
+    nav { position: sticky; top: 0; backdrop-filter: blur(6px); background: rgba(255,255,255,0.75); border-bottom: 1px solid #e9eef3; z-index: 10; }
+    nav .wrap { max-width: var(--maxw); margin: 0 auto; display: flex; align-items: center; gap: 1rem; padding: .7rem 1rem; }
+    nav .brand { font-weight: 800; letter-spacing: 0.3px; color: #0b1b2a; }
+    nav a { color: #0b1b2a; text-decoration: none; font-weight: 600; opacity: .9; }
+    nav ul { margin: 0 0 0 auto; padding: 0; display: flex; gap: 1rem; list-style: none; }
+    section { padding: 3rem 1rem; }
+    .wrap { max-width: var(--maxw); margin: 0 auto; }
+    .grid { display: grid; gap: 1rem; }
+    .grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+    .grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+    @media (max-width: 900px) { .grid.cols-3, .grid.cols-2 { grid-template-columns: 1fr; } }
+    .card { border: 1px solid #e9eef3; border-radius: 14px; padding: 1rem; background: #fff; }
+    .card h3 { margin-top: 0.2rem; }
+    .badge { display: inline-block; padding: .25rem .6rem; border-radius: 999px; font-size: .8rem; border: 1px solid #e9eef3; margin-bottom: .4rem; }
+    .muted { color: #4b5b6c; }
+    footer { background: #0b1b2a; color: #e9eef3; padding: 2rem 1rem; }
+    footer a { color: #ffcf33; text-decoration: none; }
+    .gallery img { width: 100%; height: 260px; object-fit: cover; border-radius: 12px; border: 1px solid #e9eef3; }
+    .split { display: grid; grid-template-columns: 1.1fr .9fr; gap: 1.5rem; align-items: center; }
+    @media (max-width: 900px) { .split { grid-template-columns: 1fr; } }
+    .faq details { border: 1px solid #e9eef3; border-radius: 12px; padding: 1rem; background: #fff; }
+    .faq summary { cursor: pointer; font-weight: 700; }
+    .flag { font-weight: 700; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="wrap">
+      <div class="brand">Mister Party Boat</div>
+      <ul>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#faq">Preguntas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <h1>Vive Miami desde tu propio yate</h1>
+      <p>Capitán incluido, música, luces y atardeceres inolvidables. Hasta 13 personas. Precios claros, cero sorpresas.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://wa.me/15551234567?text=Hola%20Quiero%20reservar%20un%20yate%20en%20Miami">Reservar por WhatsApp</a>
+        <a class="btn ghost" href="#contacto">Solicitar disponibilidad</a>
+      </div>
+      <p class="muted" style="margin-top:.6rem">Salimos del Miami River • Mister Party Boat – Miami Yacht Rental</p>
+    </div>
+  </header>
+
+  <section id="servicios">
+    <div class="wrap">
+      <h2>¿Qué incluye?</h2>
+      <div class="grid cols-3">
+        <div class="card">
+          <span class="badge">Incluido</span>
+          <h3>Capitán profesional</h3>
+          <p class="muted">Pilotos certificados para una experiencia segura y relajada.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Fiesta</span>
+          <h3>Música y luces</h3>
+          <p class="muted">Bluetooth, luces LED, máquina de humo y buen ambiente.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Comodidad</span>
+          <h3>A/C, hielo y agua</h3>
+          <p class="muted">Aire acondicionado, nevera con hielo, agua fría y estera flotante.</p>
+        </div>
+      </div>
+      <div class="card" style="margin-top:1rem">
+        <strong class="flag">Ideal para:</strong> cumpleaños, despedidas de soltera, atardeceres y tours por islas.
+      </div>
+    </div>
+  </section>
+
+  <section id="galeria">
+    <div class="wrap">
+      <h2>Galería</h2>
+      <div class="gallery grid cols-3">
+        <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?q=80&w=1200&auto=format&fit=crop" alt="Yate en Miami al atardecer">
+        <img src="https://images.unsplash.com/photo-1544551763-7ef046f413e1?q=80&w=1200&auto=format&fit=crop" alt="Fiesta con amigos a bordo">
+        <img src="https://images.unsplash.com/photo-1532634896-26909d0d4b6a?q=80&w=1200&auto=format&fit=crop" alt="Vista de la ciudad desde el agua">
+      </div>
+    </div>
+  </section>
+
+  <section class="split">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <h2>¿Cómo funciona?</h2>
+          <ol class="muted">
+            <li>Elige fecha y horario (mínimo 4 horas).</li>
+            <li>Confirma tu ruta: islas, anclaje y regreso.</li>
+            <li>Realiza el depósito para asegurar tu salida.</li>
+          </ol>
+          <p class="muted">Niños: nuestros salvavidas son a partir de 6 años. Si traes un bebé, cuenta dentro del máximo de 13 personas y trae su propio chaleco.</p>
+        </div>
+        <div class="card">
+          <h3>Reserva rápida</h3>
+          <p class="muted">También puedes escribirnos por Instagram o completar el formulario.</p>
+          <p><a class="btn" href="https://instagram.com/mi_instagram" target="_blank" rel="noopener">Instagram</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="faq">
+    <div class="wrap">
+      <h2>Preguntas frecuentes</h2>
+      <div class="grid cols-2">
+        <details open class="card">
+          <summary>¿Cuál es el punto de salida?</summary>
+          <p>Salimos desde el Miami River. Te enviaremos el punto exacto tras confirmar tu reserva.</p>
+        </details>
+        <details class="card">
+          <summary>¿Cuántas personas pueden ir?</summary>
+          <p>Hasta 13 personas por yate (incluye bebés y niños).</p>
+        </details>
+        <details class="card">
+          <summary>¿Puedo llevar comida y bebidas?</summary>
+          <p>Sí. Contamos con nevera con hielo y agua. No incluyas vasos de vidrio por seguridad.</p>
+        </details>
+        <details class="card">
+          <summary>¿Cómo es el itinerario típico?</summary>
+          <p>1h de ida, 2h anclados, 1h de regreso. Podemos ajustar según el clima y la marea.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="wrap">
+      <h2>Consulta disponibilidad</h2>
+      <p class="muted">Completa el formulario y te responderemos lo antes posible.</p>
+      <form class="card" method="POST" action="https://example.com/form-handler">
+        <div class="grid cols-2">
+          <div>
+            <label>Nombre</label>
+            <input name="name" required placeholder="Tu nombre" style="width:100%;padding:.8rem;border:1px solid #e9eef3;border-radius:10px;">
+          </div>
+          <div>
+            <label>Teléfono / WhatsApp</label>
+            <input name="phone" required placeholder="+1 (___) ___-____" style="width:100%;padding:.8rem;border:1px solid #e9eef3;border-radius:10px;">
+          </div>
+          <div>
+            <label>Fecha y horario</label>
+            <input name="date" placeholder="Ej. 12 de octubre, 4–8 pm" style="width:100%;padding:.8rem;border:1px solid #e9eef3;border-radius:10px;">
+          </div>
+          <div>
+            <label>Número de personas</label>
+            <input name="people" type="number" min="1" max="13" placeholder="Hasta 13" style="width:100%;padding:.8rem;border:1px solid #e9eef3;border-radius:10px;">
+          </div>
+          <div style="grid-column:1/-1">
+            <label>Mensaje</label>
+            <textarea name="message" rows="4" placeholder="Cuéntanos qué tipo de salida quieres (cumpleaños, atardecer, etc.)" style="width:100%;padding:.8rem;border:1px solid #e9eef3;border-radius:10px;"></textarea>
+          </div>
+        </div>
+        <button class="btn primary" type="submit" style="margin-top: .8rem;">Enviar</button>
+      </form>
+      <p class="muted" style="margin-top: .8rem;">Sugerencia: reemplaza el <code>action</code> del formulario con un servicio como Formspree, Getform o tu backend.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <p><strong>Mister Party Boat – Miami Yacht Rental</strong></p>
+      <p>Tel: <a href="tel:+13050000000">+1 (305) 000‑0000</a> · WhatsApp: <a href="https://wa.me/15551234567">+1 555 123 4567</a></p>
+      <p>© <span id="y"></span> Mister Party Boat. Todos los derechos reservados.</p>
+    </div>
+    <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+  </footer>
+</body>
+</html>
